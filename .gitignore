@@ -1,0 +1,30 @@
+# Logged trip data (kept local only)
+data/
+
+# KiCad backups, caches and local settings
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.kicad_sch-bak
+*.bak
+_autosave-*
+~*.lck
+hardware/trash/
+
+# Visual Studio / Python
+.vs/
+*.vcxproj.user
+*.suo
+__pycache__/
+*.pyc
+x64/
+Debug/
+Release/
+
+# Arduino build output
+build/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

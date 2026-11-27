@@ -1,0 +1,260 @@
+ERC report (2026-01-14T05:48:02-0500, Encoding UTF8)
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(73.66 mm, 75.184 mm): Symbol M4_LEFT1 Pin 10 [Pin_10, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(76.20 mm, 75.184 mm): Symbol M4_LEFT1 Pin 9 [Pin_9, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(88.90 mm, 75.184 mm): Symbol M4_LEFT1 Pin 4 [Pin_4, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(91.44 mm, 75.184 mm): Symbol M4_LEFT1 Pin 3 [Pin_3, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(63.50 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(66.04 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 2 [Pin_2, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(68.58 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 3 [Pin_3, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(96.52 mm, 75.184 mm): Symbol M4_LEFT1 Pin 1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(71.12 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 4 [Pin_4, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(73.66 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 5 [Pin_5, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(58.42 mm, 113.03 mm): Symbol Shield_6pin1 Pin 1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(83.82 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 9 [Pin_9, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(86.36 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 10 [Pin_10, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(88.90 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 11 [Pin_11, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(96.52 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 14 [Pin_14, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(136.652 mm, 104.14 mm): Symbol ~2 Pin 1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(139.192 mm, 104.14 mm): Symbol ~2 Pin 2 [Pin_2, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(144.272 mm, 104.14 mm): Symbol ~2 Pin 4 [Pin_4, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(63.50 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(63.50 mm, 74.93 mm): Vertical Wire, length 0.254 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(63.50 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(66.04 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(66.04 mm, 63.50 mm): Vertical Wire, length 11.684 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(66.04 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(68.58 mm, 66.04 mm): Vertical Wire, length 9.144 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(68.58 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(68.58 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(71.12 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(71.12 mm, 66.04 mm): Vertical Wire, length 9.144 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(71.12 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(73.66 mm, 76.20 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(76.20 mm, 75.184 mm): Symbol M4_LEFT1 Pin 9 [Pin_9, Passive, Line]
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(76.20 mm, 76.20 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(78.74 mm, 71.12 mm): Vertical Wire, length 4.064 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(78.74 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(78.74 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(81.28 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(81.28 mm, 72.39 mm): Vertical Wire, length 2.794 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(81.28 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(69.85 mm, 87.376 mm): Vertical Wire, length 0.254 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(69.85 mm, 87.376 mm): Vertical Wire, length 0.254 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.82 mm, 75.184 mm): Vertical Wire, length 2.286 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.82 mm, 73.66 mm): Vertical Wire, length 1.524 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(86.36 mm, 74.422 mm): Vertical Wire, length 0.762 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(83.82 mm, 75.184 mm): Vertical Wire, length 2.286 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(77.47 mm, 87.376 mm): Vertical Wire, length 0.254 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(77.47 mm, 87.376 mm): Vertical Wire, length 0.254 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(88.90 mm, 76.20 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(63.50 mm, 99.06 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(63.50 mm, 100.076 mm): Symbol M4_RIGHT1 Pin 1 [Pin_1, Passive, Line]
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(91.44 mm, 76.20 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(66.04 mm, 99.06 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.98 mm, 68.58 mm): Vertical Wire, length 6.604 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.98 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(68.58 mm, 99.06 mm): No Connect
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(93.98 mm, 75.184 mm): Vertical Wire, length 1.016 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(71.12 mm, 99.06 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(96.52 mm, 76.20 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(73.66 mm, 99.06 mm): No Connect
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(76.20 mm, 100.076 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(76.20 mm, 100.076 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(76.20 mm, 109.22 mm): Vertical Wire, length 9.144 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.71 mm, 86.106 mm): Vertical Wire, length 2.794 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(77.47 mm, 100.076 mm): Horizontal Wire, length 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(77.47 mm, 91.44 mm): Vertical Wire, length 8.636 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.98 mm, 86.106 mm): Horizontal Wire, length 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(81.28 mm, 100.33 mm): Vertical Wire, length 0.254 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(83.82 mm, 99.06 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(99.06 mm, 86.106 mm): Symbol R2 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(99.06 mm, 86.106 mm): Vertical Wire, length 0.254 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(86.36 mm, 99.06 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(88.90 mm, 99.06 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(91.44 mm, 100.076 mm): Vertical Wire, length 5.334 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.98 mm, 100.076 mm): Vertical Wire, length 6.604 mm
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(96.52 mm, 99.06 mm): No Connect
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.49 mm, 85.09 mm): Vertical Wire, length 0.254 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.49 mm, 84.836 mm): Vertical Wire, length 1.016 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.744 mm, 84.836 mm): Horizontal Wire, length 0.254 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.49 mm, 85.09 mm): Horizontal Wire, length 0.254 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.744 mm, 85.09 mm): Vertical Wire, length 0.254 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(125.73 mm, 74.422 mm): Vertical Wire, length 86.868 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(125.73 mm, 74.422 mm): Horizontal Wire, length 39.37 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(141.732 mm, 104.14 mm): Symbol ~2 Pin 3 [Pin_3, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(141.732 mm, 104.14 mm): Vertical Wire, length 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(141.732 mm, 106.68 mm): Horizontal Wire, length 42.672 mm
+
+ ** ERC messages: 85  Errors 18  Warnings 67
