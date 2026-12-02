@@ -1,28 +1,22 @@
 # Logged trip data (kept local only)
 data/
 
-# KiCad backups, caches and local settings
+# Older firmware kept on this PC only (the repo holds the latest version)
+firmware/Brakelight_ESP32/
+
+# KiCad backups, caches, reports and local settings
 *-backups/
 fp-info-cache
 *.kicad_prl
 *.kicad_sch-bak
 *.bak
+*.rpt
 _autosave-*
 ~*.lck
-hardware/trash/
 
-# Visual Studio / Python
-.vs/
-*.vcxproj.user
-*.suo
-__pycache__/
-*.pyc
-x64/
-Debug/
-Release/
-
-# Arduino build output
+# Arduino / PlatformIO build output
 build/
+.pio/
 
 # OS clutter
 Thumbs.db
